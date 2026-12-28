@@ -70,11 +70,11 @@ I believe in writing maintainable code, building practical products, and continu
 
 ### 📊 GitHub Overview
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=neezamee&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=neezaamee&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=neezamee&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=neezaamee&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=neezamee&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=neezaamee&theme=tokyonight&hide_border=true)
 
 ---
 
